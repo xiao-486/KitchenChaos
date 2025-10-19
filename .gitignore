@@ -1,27 +1,12 @@
-# Unity 基础忽略文件
-/[Ll]ibrary/          # 编译缓存（核心必忽略）
-/[Tt]emp/             # 临时文件
-/[Oo]bj/              # 编译产物
-/[Bb]uild/            # 打包输出文件夹
-/[Bb]uilds/
-/[Ll]ogs/             # 日志文件
-/[Uu]ser[Ss]ettings/  # 用户设置（避免多人协作冲突）
-
-# 隐藏文件
-.DS_Store              # Mac系统隐藏文件
-Thumbs.db              # Windows系统缩略图文件
-
-# 其他冗余文件
-*.pidb.meta
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
-
-# IDE相关（如果用IDEA/VS）
-.idea/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+.DS_Store
+Thumbs.db
+.vs/
 .vscode/
 *.sln
 *.csproj
-*.suo
-*.user
